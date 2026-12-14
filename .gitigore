@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+vectorstore/
+data/uploaded_pdfs/
+.pytest_cache/
+.vscode/
